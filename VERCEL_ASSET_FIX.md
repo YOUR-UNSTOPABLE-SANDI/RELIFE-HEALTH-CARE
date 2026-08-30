@@ -18,11 +18,11 @@ client/public/assets/relife-appointment-texture.png
 
 Replace each existing `/manus-storage/...` path with the matching static public path below.
 
-| Existing managed-preview path | Replace with this Vercel-safe path |
-|---|---|
-| `/manus-storage/relife-mark_923ba749.png` | `/assets/relife-logo.png` |
-| `/manus-storage/relife-hero-care-map_c895ffe4.png` | `/assets/relife-hero-care-map.png` |
-| `/manus-storage/relife-care-detail_84f90222.png` | `/assets/relife-care-detail.png` |
+| Existing managed-preview path                            | Replace with this Vercel-safe path       |
+| -------------------------------------------------------- | ---------------------------------------- |
+| `/manus-storage/relife-mark_923ba749.png`                | `/assets/relife-logo.png`                |
+| `/manus-storage/relife-hero-care-map_c895ffe4.png`       | `/assets/relife-hero-care-map.png`       |
+| `/manus-storage/relife-care-detail_84f90222.png`         | `/assets/relife-care-detail.png`         |
 | `/manus-storage/relife-appointment-texture_e327888e.png` | `/assets/relife-appointment-texture.png` |
 
 ## 3. Add the favicon
