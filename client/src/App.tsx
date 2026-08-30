@@ -3,6 +3,7 @@
  */
 import { useEffect, useState } from "react";
 import { Cross, HeartPulse } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
@@ -26,5 +27,5 @@ function LoadingScreen({ onComplete }: { onComplete: () => void }) {
 
 export default function App() {
   const [loading, setLoading] = useState(true);
-  return <ErrorBoundary><ThemeProvider defaultTheme="light"><TooltipProvider><Toaster /><div className={loading ? "app-frame is-loading" : "app-frame is-ready"}><Router /></div>{loading && <LoadingScreen onComplete={() => setLoading(false)} />}</TooltipProvider></ThemeProvider></ErrorBoundary>;
+  return <ErrorBoundary><ThemeProvider defaultTheme="light"><TooltipProvider><Toaster /><Analytics /><div className={loading ? "app-frame is-loading" : "app-frame is-ready"}><Router /></div>{loading && <LoadingScreen onComplete={() => setLoading(false)} />}</TooltipProvider></ThemeProvider></ErrorBoundary>;
 }
